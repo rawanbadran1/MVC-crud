@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RAWAN BADRAN\\Documents\\asp\\mvc\\example1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7427EE36-0EF0-4F45-A4D3-D78A47624D81}|example1\\example1.csproj|c:\\users\\rawan badran\\documents\\asp\\mvc\\example1\\example1\\controllers\\productescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7427EE36-0EF0-4F45-A4D3-D78A47624D81}|example1\\example1.csproj|solutionrelative:example1\\controllers\\productescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7427EE36-0EF0-4F45-A4D3-D78A47624D81}|example1\\example1.csproj|c:\\users\\rawan badran\\documents\\asp\\mvc\\example1\\example1\\views\\productes\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7427EE36-0EF0-4F45-A4D3-D78A47624D81}|example1\\example1.csproj|solutionrelative:example1\\views\\productes\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7427EE36-0EF0-4F45-A4D3-D78A47624D81}|example1\\example1.csproj|c:\\users\\rawan badran\\documents\\asp\\mvc\\example1\\example1\\views\\productes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7427EE36-0EF0-4F45-A4D3-D78A47624D81}|example1\\example1.csproj|solutionrelative:example1\\views\\productes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/./mvc13/True/SqlTable/dbo.categories.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7427EE36-0EF0-4F45-A4D3-D78A47624D81}|example1\\example1.csproj|c:\\users\\rawan badran\\documents\\asp\\mvc\\example1\\example1\\views\\productes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7427EE36-0EF0-4F45-A4D3-D78A47624D81}|example1\\example1.csproj|solutionrelative:example1\\views\\productes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 208,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dbo.categories [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/./mvc13/True/SqlTable/dbo.categories.sql",
+              "ToolTip": "dbo.categories [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-11T16:11:46.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\RAWAN BADRAN\\Documents\\asp\\mvc\\example1\\example1\\Views\\Productes\\Details.cshtml",
+              "RelativeDocumentMoniker": "example1\\Views\\Productes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\RAWAN BADRAN\\Documents\\asp\\mvc\\example1\\example1\\Views\\Productes\\Details.cshtml",
+              "RelativeToolTip": "example1\\Views\\Productes\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T14:42:10.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductesController.cs",
+              "DocumentMoniker": "C:\\Users\\RAWAN BADRAN\\Documents\\asp\\mvc\\example1\\example1\\Controllers\\ProductesController.cs",
+              "RelativeDocumentMoniker": "example1\\Controllers\\ProductesController.cs",
+              "ToolTip": "C:\\Users\\RAWAN BADRAN\\Documents\\asp\\mvc\\example1\\example1\\Controllers\\ProductesController.cs",
+              "RelativeToolTip": "example1\\Controllers\\ProductesController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T11:54:58.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\RAWAN BADRAN\\Documents\\asp\\mvc\\example1\\example1\\Views\\Productes\\Create.cshtml",
+              "RelativeDocumentMoniker": "example1\\Views\\Productes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\RAWAN BADRAN\\Documents\\asp\\mvc\\example1\\example1\\Views\\Productes\\Create.cshtml",
+              "RelativeToolTip": "example1\\Views\\Productes\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T14:41:42.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "C:\\Users\\RAWAN BADRAN\\Documents\\asp\\mvc\\example1\\example1\\Views\\Productes\\Home.cshtml",
+              "RelativeDocumentMoniker": "example1\\Views\\Productes\\Home.cshtml",
+              "ToolTip": "C:\\Users\\RAWAN BADRAN\\Documents\\asp\\mvc\\example1\\example1\\Views\\Productes\\Home.cshtml",
+              "RelativeToolTip": "example1\\Views\\Productes\\Home.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T11:57:25.69Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

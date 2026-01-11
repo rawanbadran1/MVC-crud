@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body > 
+        <table >
+
+        <caption>All Category</caption>
+
+         <thead>
+         <tr>
+                <td> ID</td>
+                <td> Action1</td>
+                <td> Action2</td>
+         </tr>
+         </thead>
+         <tbody>
+         @foreach(var item in Model ){
+             <tr>
+             <td>  @item.Id</td>
+             <td> <a href="/Productes/Details/@item.Id" class="btn btn-info "> details </a></td>
+             <td><a href="/Productes/Delete/@item.Id" class="btn btn-info btn-danger "> delete </a></td>
+             </tr>
+         }
+         </tbody>
+        </table>
+
+
+    @*         @foreach(var item in Model ){ *@
+    @*     <td>Id : @item.Id</td><h2>Id : @item.Id</h2> *@
+    @*     <a href="/Productes/Details/@item.Id" class="btn btn-info "> details </a> *@
+    @*     <a href="/Productes/Delete/@item.Id" class="btn btn-info btn-danger "> delete </a> *@
+    @* } *@
+        
+    </body>
+
+</html>
+    <titl></titl>
